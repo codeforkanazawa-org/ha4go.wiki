@@ -1,5 +1,3 @@
-
-
 Heroku
 ======
 
@@ -12,6 +10,11 @@ Deploy
 heroku git:remote -a pkj-ha4go
 heroku addons:create heroku-postgresql --name ha4go-db
 ```
+
+これで `git push heroku master` で deployできる。
+
+適時、 `heroku run rake assets:precompile` で アセットを準備したり
+`heroku run rake db:migrate` で migrateすること。
 
 Facebook App ID
 ---------------
@@ -31,3 +34,16 @@ https://pkj-ha4go.herokuapp.com
 ```
 
 の2つ分Appを自分のfacebookアカウントで作成しておくと楽。
+
+### localhost(rails s)の場合 ###
+
+`.env` に書きます。このファイルはaddしないこと。
+
+### Heroku の場合 ###
+
+shellから以下を実行。
+
+```
+heroku config:add FACEBOOK_APP_ID=14489980XXXXXXXX
+heroku config:add FACEBOOK_APP_SECRET=af51324bc859b7XXXXXXXXXXXXXX
+```
