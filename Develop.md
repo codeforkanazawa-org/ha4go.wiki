@@ -14,6 +14,12 @@ heroku addons:create heroku-postgresql --name ha4go-db
 適時、 `heroku run rake assets:precompile` で アセットを準備したり
 `heroku run rake db:migrate` で migrateすること。
 
+1stデプロイ時には下記コマンドでDBを初期化しておいてください。移行は migrate できるようになるはず。
+
+```
+heroku run rake db:reset
+```
+
 Facebook App ID
 ---------------
 
