@@ -4,8 +4,6 @@ Heroku
 Deploy
 ------
 
-2015-06-12 現状ではSQLite3を使ってるのでpostgresqlはいらないかも
-
 ```
 heroku git:remote -a pkj-ha4go
 heroku addons:create heroku-postgresql --name ha4go-db
