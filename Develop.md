@@ -51,3 +51,8 @@ shellから以下を実行。
 heroku config:add FACEBOOK_APP_ID=14489980XXXXXXXX
 heroku config:add FACEBOOK_APP_SECRET=af51324bc859b7XXXXXXXXXXXXXX
 ```
+
+参考情報
+--------
+
+http://www.ownway.info/Ruby/heroku/how/management/database
