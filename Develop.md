@@ -56,3 +56,19 @@ heroku config:add FACEBOOK_APP_SECRET=af51324bc859b7XXXXXXXXXXXXXX
 --------
 
 http://www.ownway.info/Ruby/heroku/how/management/database
+
+
+SMTP Server
+============
+
+メールサーバの情報は以下の内容を `.env` に書くか、環境変数で渡してください。
+(これらは secrets.yaml で展開されます。)
+
+```
+SMTP_SERVER='smtp.gmail.com'
+SMTP_PORT=587
+SMTP_DOMAIN='sample-domain.com'
+SMTP_USER='sender@sample-domain.com'
+SMTP_PASSWORD='sender_no_password'
+```
+
