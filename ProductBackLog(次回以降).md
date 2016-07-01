@@ -36,5 +36,5 @@
 
 ### 3.プロジェクト評価
 #### 課題の評価を行えるようにしたい。（どのような評価基準にするか調査中）
-参考：[内閣府社会的インパクトWG資料](https://www.npo-homepage.go.jp/uploads/social-impact-hyouka-gaiyou.pdf)
-参考：[社会的インパクト評価ツールセット実践マニュアル](http://impactmeasurement.jp/about/guidance.html)
+- 参考：[内閣府社会的インパクトWG資料](https://www.npo-homepage.go.jp/uploads/social-impact-hyouka-gaiyou.pdf)
+- 参考：[社会的インパクト評価ツールセット実践マニュアル](http://impactmeasurement.jp/about/guidance.html)
